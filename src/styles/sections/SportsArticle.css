@@ -1,0 +1,65 @@
+.article-cover-con {
+  position: relative;
+  box-sizing: border-box;
+  height: 50%;
+}
+
+.article-cover-con img,
+.article-cover-con div {
+  position: absolute;
+}
+
+.article-cover-con img {
+  width: 100%;
+}
+
+.article-cover-con div {
+  right: 0;
+  margin-top: 0.5vw;
+  scale: 0.7;
+}
+
+.uploader-con {
+  display: flex;
+  gap: 1vw;
+  margin: 1vw 0;
+  align-items: center;
+}
+
+.uploader-con img {
+  width: 2.5vw;
+  height: 2.5vw;
+}
+
+.article-content-con {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vw;
+}
+
+.article-content-con p:first-child {
+  font-size: 13px;
+}
+
+.article-content-con p,
+.article-content-con h3 {
+  margin: 0%;
+}
+
+.article-content-con p {
+  color: rgb(92, 92, 92);
+}
+
+.article-content-con h4 {
+  font-weight: 600;
+}
+
+.sports-article-navigate-con {
+  display: flex;
+  gap: 1.5vw;
+  margin-top: 2vw;
+}
+
+.sports-article-navigate-con div .disable {
+  opacity: 0.5;
+}

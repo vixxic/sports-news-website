@@ -1,0 +1,32 @@
+.category-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  height: 100%;
+}
+
+.category-card.reverse {
+  flex-direction: column-reverse;
+}
+
+.category-name {
+  background-color: #ebeef3;
+  padding: 2vw 2vw;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.category-name p {
+  font-weight: 1000;
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  margin: 0%;
+  text-align: center;
+
+  background: linear-gradient(180deg, #262626 0%, #7b8491 50%, #b8c2ce 100%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

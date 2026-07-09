@@ -1,0 +1,97 @@
+#trending-section {
+  display: flex;
+  background: #ebeef3;
+  box-sizing: border-box;
+  padding: 2vw;
+  border-radius: 5px;
+  gap: 1vw;
+}
+
+hr {
+  border: none;
+  height: 1.5px;
+  background-color: #d4d4d4;
+  width: 55%;
+  margin: 10px 0;
+  margin-left: auto;
+}
+
+.trending-text-content {
+  width: 50%;
+}
+
+.trending-text-content h2 {
+  margin-top: 0;
+}
+
+.news-con {
+  display: flex;
+  flex-direction: column;
+}
+
+.news-box {
+  display: flex;
+  gap: 1.5vw;
+}
+
+.news-des-con {
+  padding-right: clamp(12px, 2.2vw, 40px);
+}
+
+.news-des-con .date {
+  font-size: clamp(8px, 1vw, 10px);
+  margin-bottom: 5px;
+  color: #696868;
+}
+
+.news-des-con .title {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin: 0%;
+}
+
+.news-des-con .des {
+  font-size: clamp(10px, 1.2vw, 12px);
+  color: #696868;
+}
+
+.trending-news-img-con {
+  position: relative;
+  margin: -2vw -2vw -2vw 0;
+  flex: 1;
+}
+
+.trending-news-img-con img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.img-text-con {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 2vw;
+  background: rgb(0, 0, 0, 0.6);
+  border-radius: 5px;
+}
+
+.img-text-con div {
+  color: white;
+}
+
+.sub-main-title-con p {
+  font-size: clamp(16px, 2vw, 20px);
+  margin-bottom: 8px;
+}
+
+.sub-main-title-con h1 {
+  margin: 0%;
+  font-weight: 1000;
+  font-size: clamp(28px, 4vw, 38.5px);
+}

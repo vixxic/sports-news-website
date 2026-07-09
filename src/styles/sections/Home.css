@@ -1,0 +1,55 @@
+#home-section {
+  width: 100%;
+}
+
+.home-sec-content {
+  position: relative;
+  height: 640px;
+  width: 100%;
+}
+
+.basket-ball-img {
+  position: absolute;
+  top: -10%;
+  left: -4%;
+  opacity: 0.8;
+}
+
+.basket-ball-player {
+  position: absolute;
+  top: 5%;
+  left: 18%;
+  scale: 0.9;
+}
+
+.title-home {
+  position: absolute;
+  top: 18%;
+  left: 0%;
+}
+
+.today-news {
+  position: absolute;
+  top: 18%;
+  width: 20%;
+  right: 0%;
+}
+
+.continue-con {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  bottom: 0;
+  left: 42%;
+}
+
+@media (min-width: 1921px) {
+  .basket-ball-player {
+    top: 3%;
+  }
+
+  .title-home,
+  .today-news {
+    top: 13%;
+  }
+}
