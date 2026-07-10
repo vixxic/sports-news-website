@@ -1,4 +1,5 @@
 import "../styles/sections/Category.css";
+import { useEffect } from "react";
 import CategoryContentBox from "../components/CategoryContentBox";
 
 const category = [
@@ -24,13 +25,33 @@ const category = [
   },
 ];
 
+//gsap
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+
+gsap.registerPlugin(ScrollTrigger);
+
 function Category() {
+  useEffect(() => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: "#category-section",
+        start: "40% bottom",
+      },
+    });
+
+    tl.from(".category-card-0-con", { y: 100, opacity: 0 });
+    tl.from(".category-card-2-con", { y: 100, opacity: 0 }, "<");
+    tl.from(".category-card-1-con", { y: -100, opacity: 0 }, "<");
+    tl.from(".category-card-3-con", { y: -100, opacity: 0 }, "<");
+  }, []);
+
   return (
     <div id="category-section" className="section">
       <h2>Category</h2>
       <div className="category-box-con">
         {category.map((cate, index) => (
-          <div key={index}>
+          <div className={`category-card-${index}-con `} key={index}>
             <CategoryContentBox
               sportname={cate.sport}
               imgTitle={cate.imgTitle}

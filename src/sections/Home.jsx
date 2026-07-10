@@ -1,7 +1,24 @@
 import "../styles/sections/Home.css";
+import { useEffect } from "react";
+
 import BlackBtn from "../components/BlackBtn";
 
+//gsap
+import gsap from "gsap";
+
 function Home() {
+  useEffect(() => {
+    gsap
+      .timeline()
+      .from(".basket-ball-player", {
+        y: 100,
+        opacity: 0,
+        ease: "power1.out",
+      })
+      .from(".title-home", { x: -100, opacity: 0, ease: "power1.out" })
+      .from(".today-news", { x: 100, opacity: 0, ease: "power1.out" }, "<")
+      .from(".continue-con", { opacity: 0, ease: "power1.out" });
+  }, []);
   return (
     <div id="home-section" className="section">
       <div className="home-sec-content">

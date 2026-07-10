@@ -1,7 +1,23 @@
 import "../styles/sections/TrendingNews.css";
+import { useEffect } from "react";
 import WhiteBorderDiv from "../components/WhiteBorderDiv";
 
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+
+gsap.registerPlugin(ScrollTrigger);
+
 function TrendingNews() {
+  useEffect(() => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: "#trending-section",
+        start: "50% bottom",
+      },
+    });
+
+    tl.from(".img-text-con div, .sub-main-title-con", { opacity: 0, x: "100" });
+  }, []);
   return (
     <div id="trending-section">
       <div className="trending-text-content">

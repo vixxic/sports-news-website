@@ -20,21 +20,42 @@ import { contents, contentsFooter } from "./data/paginationData";
 //lenis
 import Lenis from "lenis";
 
+//gsap
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+
+gsap.registerPlugin(ScrollTrigger);
+
 function App() {
   useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2,
-      smoothWheel: true,
+    //gsap animation
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: "#recentnews-clubrank-con",
+        markers: true,
+        start: "20% bottom",
+      },
     });
 
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
+    tl.from("#recent-news-section", { opacity: 0, x: -100 });
+    tl.from("#club-rank-section", { opacity: 0, x: 100 }, "<");
 
-    requestAnimationFrame(raf);
+    //lenis
+    const lenis = new Lenis({
+      duration: 1.2,
+    });
+
+    lenis.on("scroll", ScrollTrigger.update);
+
+    const update = (time) => {
+      lenis.raf(time * 1000);
+    };
+
+    gsap.ticker.add(update);
+    gsap.ticker.lagSmoothing(0);
 
     return () => {
+      gsap.ticker.remove(update);
       lenis.destroy();
     };
   }, []);
